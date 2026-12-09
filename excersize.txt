@@ -53,3 +53,6 @@ css
 -use gradients
 -add transform effects
 -create hover animations.ls and hover zoom effect.
+9. education website
+-create Home,About,Courses,Teachers,Student registration and Contact pages.
+10.create a photo gallery using flexbox with different image sizes.
