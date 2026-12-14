@@ -60,3 +60,5 @@ css
 -create 6 product cards with images,prices,disocunt labels and hover zoom effect.
 12.restaurant website homepage
 -design navbar,hero section,menu cards and footer.
+13.neon text animations
+-use @keyframes,text-shadow and infinite animation.
