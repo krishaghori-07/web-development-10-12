@@ -62,3 +62,5 @@ css
 -design navbar,hero section,menu cards and footer.
 13.neon text animations
 -use @keyframes,text-shadow and infinite animation.
+14.Fashion store website
+-create product grids,sale banners,category sections and hover animations.
