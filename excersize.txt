@@ -64,3 +64,5 @@ css
 -use @keyframes,text-shadow and infinite animation.
 14.Fashion store website
 -create product grids,sale banners,category sections and hover animations.
+15.create a glowing hover effect to all statistic cards.
+16.create a css-only dropdown navigation menu.
