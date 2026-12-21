@@ -68,3 +68,15 @@ css
 16.create a css-only dropdown navigation menu.
 17.create a responsive mobile bottom navigation bar.
 18.create a dark theme using css variables.
+19.display 4 product cards in one row on desktop.
+20.display 2 product cards in one row on tablets.
+21.display 1 product card in one row on mobile.
+22.make the navbar responsive.
+23.create a login and Registration page.
+24.create a shopping cart page.
+25. create a customer review section.
+26.create a payment page design.
+27.create my orders page.
+28.create a product-search bar design.
+29.create a special offers page.
+30.Adjust the footer into one column on mobile. 
