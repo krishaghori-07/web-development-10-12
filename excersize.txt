@@ -80,3 +80,8 @@ css
 28.create a product-search bar design.
 29.create a special offers page.
 30.Adjust the footer into one column on mobile. 
+--------------------------------------
+bootstrap
+--------------------------------------
+1.create one file which include three buttons
+2.create one nfile which has the 4 paragraphs in this 2 have the container class and 2 have the contaner-fluid class.
