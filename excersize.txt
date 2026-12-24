@@ -85,3 +85,9 @@ bootstrap
 --------------------------------------
 1.create one file which include three buttons
 2.create one nfile which has the 4 paragraphs in this 2 have the container class and 2 have the contaner-fluid class.
+3.create 3 pargraphs 
+-use bootstrap colors like text-primary,text-success and text-danger.
+4.paragraph styling
+-create 3 pragraphs.
+-Apply text-center,text-startand text-end.
+-change paragraph colors.
