@@ -80,14 +80,21 @@ css
 28.create a product-search bar design.
 29.create a special offers page.
 30.Adjust the footer into one column on mobile. 
---------------------------------------
-bootstrap
---------------------------------------
-1.create one file which include three buttons
-2.create one nfile which has the 4 paragraphs in this 2 have the container class and 2 have the contaner-fluid class.
-3.create 3 pargraphs 
+---------------------------------------------------------------------------------
+Bootstrap
+---------------------------------------------------------------------------------
+1.create 3 pargraphs 
 -use bootstrap colors like text-primary,text-success and text-danger.
-4.paragraph styling
+2.paragraph styling
 -create 3 pragraphs.
 -Apply text-center,text-startand text-end.
 -change paragraph colors.
+3.bootstrap buttons
+-create 6 buttons:
+1.primary
+2.success
+3.danger.
+4.warning
+5.info
+6.dark
+4.create a webpage using the container and container-fluid.
