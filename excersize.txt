@@ -98,3 +98,5 @@ Bootstrap
 5.info
 6.dark
 4.create a webpage using the container and container-fluid.
+5.create 3 columns using col-md-4.
+6.create one ordered list which has the 15 students data.
