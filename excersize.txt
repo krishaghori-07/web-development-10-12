@@ -100,3 +100,5 @@ Bootstrap
 4.create a webpage using the container and container-fluid.
 5.create 3 columns using col-md-4.
 6.create one ordered list which has the 15 students data.
+7.create navigation bar with home,search,person and gear icons.
+8.change the 21_card.html include 3 more cards like the card given in the code.
